@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Познай числото!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>🎲 Познай числото!</h1>
+    <p>Компютърът е избрал число между 1 и 100. Опитай се да го познаеш!</p>
+
+    <input type="number" id="guessInput" placeholder="Въведи число..." />
+    <button id="checkBtn">Провери</button>
+
+    <p id="message"></p>
+    <p id="tries">Опити: 0</p>
+
+    <!-- 🔄 Бутон за рестарт със снимка -->
+    <button id="resetBtn" class="hidden">
+      <img src="images.jfif" alt="Презареди играта" />
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
